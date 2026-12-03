@@ -1,19 +1,40 @@
-# React + Vite
+# Tic Tac Toe
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive, two-player Tic Tac Toe game for playing on the same device. Built with React, it uses state to manage the game and effects to save player names, the starting player, and completed-game history in the browser.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Play locally with two players taking turns
+- Set custom names for X and O
+- Track wins and draws across completed games
+- View game history, including each game's winner and starting player
+- Alternate the starting player between games
+- Reset names, scores, and history
+- Responsive layout and accessible labels for game controls
 
-## React Compiler
+Saved data stays in the browser's local storage until **Reset all data** is selected. The current, unfinished board is not saved.
+![alt text](image.png)
+![alt text](image-1.png)
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## Built with
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+- React
+- JavaScript
+- Vite
+- CSS
 
-## Expanding the ESLint configuration
+## Getting started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+You'll need Node.js and npm installed.
+
+```bash
+git clone <repository-url>
+cd tictactoe
+npm install
+npm run dev
+
+This frontend project was developed with GitHub Copilot and manually edited and refined. A separate Java implementation is also available; it was created without AI assistance.
+
+Author
+Rositsa Nikolova — GitHub
+```
