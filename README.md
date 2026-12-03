@@ -13,8 +13,8 @@ A responsive, two-player Tic Tac Toe game for playing on the same device. Built 
 - Responsive layout and accessible labels for game controls
 
 Saved data stays in the browser's local storage until **Reset all data** is selected. The current, unfinished board is not saved.
-![alt text](image.png)
-![alt text](image-1.png)
+
+![alt text](image.png) ![alt text](image-1.png)
 
 ## Built with
 
