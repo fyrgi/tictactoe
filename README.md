@@ -14,7 +14,8 @@ A responsive, two-player Tic Tac Toe game for playing on the same device. Built 
 
 Saved data stays in the browser's local storage until **Reset all data** is selected. The current, unfinished board is not saved.
 
-![alt text](image.png) ![alt text](image-1.png)
+![alt text](image.png)
+![alt text](image-1.png)
 
 ## Built with
 
@@ -32,9 +33,8 @@ git clone <repository-url>
 cd tictactoe
 npm install
 npm run dev
-
+```
 This frontend project was developed with GitHub Copilot and manually edited and refined. A separate Java implementation is also available; it was created without AI assistance.
 
 Author
 Rositsa Nikolova — GitHub
-```
